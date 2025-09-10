@@ -41,6 +41,7 @@ a {
 .hero-container {
     display: flex;
     flex: initial;
+    flex-wrap: wrap;
     justify-content: space-between;
     background-color: #1F2937;
     color: white;
@@ -51,6 +52,7 @@ a {
 .hero-text {
     display: flex;
     flex-direction: column;
+    max-width: 40rem;
     gap: 16px;
 }
 
@@ -86,14 +88,15 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 2rem 5rem;
+    padding: 8rem 5rem;
 }
 
 .info-grid {
     display: flex;
     justify-content: space-between;
-    gap: 1rem;
-    padding: 2rem;
+    flex-wrap: wrap;
+    gap: 3rem;
+    padding: 3rem;
 }
 
 div .placeholder {
@@ -108,8 +111,84 @@ div .info-card {
     flex-direction: column;
     justify-content: center;
     gap: 1rem;
+    max-width: 10rem;
     align-items: center;
     text-align: center;
+}
+
+.information-container h2{
+    font-size: 36px;
+    font-weight: 900;
+}
+
+/* QUOTE SECTION  */
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    padding: 8rem 12rem;
+}
+
+p.quote-text {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+p.quote-author {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* CALL TO ACTION SECTION */
+.cta-container {
+    display: flex;
+    padding: 3rem 20rem;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.cta-content {
+    display: flex;
+    align-items: center;
+    background-color: #3882F6;
+    padding: 3rem;
+    gap: 1rem;
+}
+
+.cta-content .text h5{
+    font-size: 24px;
+}
+
+.cta-content .text p{
+    font-size: 18px;
+    min-width: 40rem;
+}
+
+.cta-content button{
+    background-color: white;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 0;
+}
+
+/* FOOTER SECTION */
+
+.footer-container {
+    display: flex;
+    background-color: #1F2937;
+    color: white;
+    padding: 2rem 5rem;
+    align-items: center;
+    justify-content: center;
 }
 /* 
 * {
